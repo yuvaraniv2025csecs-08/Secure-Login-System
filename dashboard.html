@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome, {{ username }}!</h1>
+
+    <h2>Login Successful!</h2>
+
+    <p>Your account is protected by our Secure Login System.</p>
+
+    <p>Security Features:</p>
+
+    <ul>
+        <li>Password Hashing</li>
+        <li>Input Validation</li>
+        <li>Session Management</li>
+        <li>SQL Injection Protection</li>
+    </ul>
+
+    <a href="{{ url_for('logout') }}">
+        <button>Logout</button>
+    </a>
+</div>
+
+</body>
+</html>
